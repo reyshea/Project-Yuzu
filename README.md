@@ -21,3 +21,5 @@ ffmpeg on PATH or configured in config.py
 Local RVC CLI install (paths in config.py)
 API keys in a .env file next to the scripts.(Exe release will streamline this)
 
+-Note this is an update page, real repo is private until beta release-
+
