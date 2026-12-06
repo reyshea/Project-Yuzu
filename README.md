@@ -1,4 +1,4 @@
-#Yuzu VTuber AI
+# Yuzu VTuber AI
 
 Personal AI co-host (“Yuzu”) for Twitch chat, Discord voice, mic conversation, screen vision, and TTS/RVC voice.
 Currently built for the owner’s Windows streaming PC. A more portable release may come later.
