@@ -13,7 +13,7 @@ On release: Read docs/CODEMAP.md first â€” module map, spoken-reply flow, and â€
 
 Python 3.12 for the bot (.venv); RVC often uses a separate 3.12 env (see RVC_* paths in config.py)
 
-Windows recommended for full runtime (VB-CABLE, mic/desktop loopback, RVC paths, Tk UI)
+Windows recommended for full runtime (VB-CABLE, mic/desktop loopback, RVC paths)
 
 ffmpeg on PATH or configured in config.py
 
