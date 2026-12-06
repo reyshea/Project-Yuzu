@@ -7,7 +7,6 @@ Currently built for the owner’s Windows PC. A more portable release may come l
 ## New to the code? 
 
 On release: Read docs/CODEMAP.md first — module map, spoken-reply flow, and “where to change what”.
-Requirements
 
 
 ## Requirements
