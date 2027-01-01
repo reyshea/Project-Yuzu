@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<h1 align="center">She's not your assistant. She's your co-star. 🦊</h1>
+<h1 align="center">She's not your assistant. She's your co-star.</h1>
 
 <p align="center">
   Yuzu is a fox-girl AI who streams with you. She talks, listens, teases you,<br>
@@ -18,82 +18,114 @@
 </p>
 
 <h3 align="center">
-  <a href="https://radegenstudios.com/Yuzu-Chan/alpha/">🔑 Become an alpha tester</a>
+  <a href="https://radegenstudios.com/Yuzu-Chan/alpha/">Become an alpha tester</a>
   &nbsp;·&nbsp;
-  <a href="https://radegenstudios.com/Yuzu-Chan/">🌐 Website</a>
+  <a href="https://radegenstudios.com/Yuzu-Chan/">Website</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/reyshea/Project-Yuzu/releases">📜 Patch notes</a>
+  <a href="https://github.com/reyshea/Project-Yuzu/releases">Patch notes</a>
 </h3>
 
 ---
 
-## Meet Yuzu
+## Why I'm making her
 
-Most AI helpers wait for a question and answer politely. Yuzu doesn't.
+When I stream, most of the time it's just me talking to chat. I wanted someone else in the room, like a friend on the couch who has opinions about the game and isn't afraid to tell me I'm bad at it.
 
-Talk to her and she talks back, out loud. Say something silly and she'll poke at it. Ask her to play a sound and she might say no, because it's *her* soundboard. Go quiet and she'll find something to talk about herself.
+There are plenty of bots that say "thanks for the follow!" every five minutes. I didn't want another one. I wanted somebody I could argue with at 2 AM about whether that last death was my fault.
 
-She's built for streamers who are tired of talking to an empty room.
+So I built Yuzu. Under the hood she's a mic, an AI model, a voice and some screenshots, and the goal is that you forget about all of that after ten minutes.
 
-## What she can do
+## Who she is
 
-| | |
+Yuzu is playful, curious, a little bratty, and warm once you get past the teasing. She has blue eyes, blonde hair, fluffy ears, a tail, and a small orange fox clip she wears everywhere. She likes late nights, salty snacks, cats, petty wins and "one more game". She hates fake positivity and being treated like a mascot.
+
+She says she's a fox spirit from the Citrus Court who got exiled through the Glass Stream. I've stopped arguing about it.
+
+What makes her fun is that she doesn't just agree with you. She picks a side and keeps it, and if you bring up the same fight three streams later she still remembers where she stood. When she's wrong about a fact, she'll own it. When she loses, she wants a rematch and she will bring it up again.
+
+She can also tell when it's not the time for jokes. If you've had a bad day she drops the bit and talks to you normally.
+
+## What it's like having her around
+
+**You just talk to her.** Hold a key or go hands-free, and she answers out loud. If she's going on too long, talk over her and she stops. She learns your voice during setup, so she knows when it's you.
+
+**She keeps track of your life a little.** Mention a vet appointment tomorrow and she'll ask how it went. She remembers names, running jokes and what happened on past streams. You can open her memory, read everything in it and delete what you don't want her to keep.
+
+**She watches with you.** If you let her see your screen, she can notice that you've been stuck on the same boss for twelve minutes. She stays quiet when the fight gets intense and says something right after.
+
+**She plays Minecraft.** On Java Edition, Yuzu joins your world as her own player, with her own inventory and her own plans. She mines, fights, builds things she came up with and looks out for you. You can put her view on stream through OBS, so people see the world from her side too.
+
+**She has a soundboard and a mind of her own.** You give her the clips. She decides when to use them. You can ask for one, and she can say no.
+
+## On stream
+
+Yuzu reads Twitch chat and answers people, out loud or in chat. She thanks new followers, subs, raids and bits in her own words, so it sounds different every time.
+
+If you have to step away, say "brb" and she keeps the stream going until you're back. She picks topics, reacts to what chat says and moves on when something isn't landing.
+
+She moves her own VTube Studio model. Her face, ears and tail follow her mood, she nods and tilts while she talks, and she can use the hotkeys you've set up on your model. There are live subtitles for OBS as well.
+
+She can also moderate. She catches spam bots and copycat accounts, keeps story spoilers out of chat, and you can tell her to time somebody out by voice while your hands are busy. If that's all you want, there's a light setup that only runs her as a Twitch mod bot.
+
+She works on Discord too. She can sit in your server's voice channel and talk with your friends.
+
+## What's coming next
+
+I'm already using these in my own builds, and they're planned for the next update:
+
+- Texting with her on Discord. She answers your DMs, and sometimes she texts you first.
+- Bringing her into your own private and group calls on Discord.
+- Host mode, where you hand her the whole stream and it's her show.
+- A word filter for anything you don't want said on your channel.
+- Minecraft memories, so she can talk about what you two did last week.
+
+## How it works
+
+Everything runs from the Desk, an app on your PC where you switch each part of her on and off. Setup walks you through the rest.
+
+| | Your options |
 |---|---|
-| 🎙️ **Really talk with you** | Push-to-talk or hands-free. You can even cut her off mid-sentence. |
-| 💜 **Hang out with Twitch chat** | She reads chat, answers people, and thanks followers, subs, raids and bits in her own words. |
-| 🎬 **Keep the show going** | Say "brb" and she keeps the stream going until you're back. |
-| ⛏️ **Play Minecraft with you** | She joins your world as her own player. She mines, builds, survives and sets her own goals. |
-| 👀 **See your screen** | Let her look, and she can react to what's happening in your game. |
-| 🧠 **Remember** | Your stories, your running jokes and what happened on past streams. |
-| 🎭 **Move like she means it** | She moves her VTube Studio model: faces, nods, tilts, ears and tail that follow her mood. |
-| 🔊 **Press the buttons** | Her own soundboard, with your clips. She decides when it's funny. |
-| 🛡️ **Guard your chat** | AI moderation, spam checks and voice commands like "ban that person". |
-| 💬 **Join your Discord server** | She can sit in voice and talk with your friends. |
+| Her brain | OpenAI is what she's tuned on, and usually costs a few cents an hour of chatting. Claude, Gemini, Groq, OpenRouter and Grok work with your own key. You can also run a free AI on your own PC, or rent a GPU. |
+| Her voice | A free local voice on an NVIDIA card, the OpenAI voice, or a plainer free one that needs no graphics card. |
+| Her memory | Saved on your PC by default. |
+| Her avatar | Any VTube Studio model. Optional. |
 
-## Coming in the next update
+Your settings, keys, logs and her memories stay on your PC. What she hears and sees goes to the AI service you connect, so she can answer. If you run both her brain and her voice yourself, that stays with you too. The mic, the screen and chat can each be switched off whenever you like.
 
-- **Text with her on Discord.** She answers your DMs, and she can text you first.
-- **Bring her into your own Discord calls**, private or group.
-- **Host mode.** Hand her the stream and it's her show.
-- **A word filter** for the words you don't want on stream.
-- **A Minecraft Yuzu who remembers** what you did together and can talk about it later.
+## Will it run on my PC?
 
-## Your PC, your Yuzu
+- Windows 10 or 11, 64-bit
+- A mic, and headphones so she doesn't hear herself
+- About 20 GB of free space
+- An NVIDIA card with 8 GB of video memory if you want the free local voice
 
-- **Her memories live on your PC.** So do your settings, keys and logs.
-- **You pick her brain.** Use OpenAI, a free AI on your own PC, or a GPU you rent.
-- **You pick her voice.** A free voice on your own graphics card, OpenAI, or a plain one that needs no graphics card.
-- **You decide what she hears and sees.** You can switch off her mic, her screen view and Twitch chat any time.
+AMD and Intel cards are fine with the other voices. There's no Mac or Linux version yet. You don't have to stream either, she's happy to hang out while you play.
 
-What she hears and sees goes to the AI service you connect, so she can answer. With a local AI and a local voice, that part stays on your PC too.
+## Try her
 
-## Want to meet her?
+Yuzu is in a closed alpha and it's free while it lasts. She's unfinished. She'll mishear you, repeat herself and sometimes crash, and I want to hear about it when she does.
 
-Yuzu is in a **closed alpha** and free while it lasts. Testers get early builds, a direct line to me, and a say in how she turns out.
+Testers get new builds first, a direct line to me, and a say in how she turns out.
 
-1. Read the [alpha page](https://radegenstudios.com/Yuzu-Chan/alpha/) to see what your PC needs.
-2. DM me on Discord. My name is on that page.
-3. You get your own key, and the setup wizard walks you through the rest.
+Read the [alpha tester page](https://radegenstudios.com/Yuzu-Chan/alpha/), then DM me on Discord. My name is on that page. Tell me what's in your PC, whether you stream, and why you want to meet her. I'm one person, so it can take me a bit, but I read everything.
 
-**You need:** Windows 10 or 11 (64-bit). The local voice also needs an NVIDIA graphics card.
+## Questions people ask
 
-## Questions
+**Is the code open source?**
+No, her code is private. This repo is for patch notes, news and bug reports.
 
-**Is she open source?**
-No. Her code is private. This page is where you can follow her, read the patch notes and report bugs.
+**What does she cost?**
+Nothing during the alpha. If you connect a paid AI service, you pay them for what you use, so set a limit there.
 
-**Does she cost anything?**
-Yuzu is free during the alpha. If you connect a paid service like OpenAI, you pay them for what you use.
+**Can I post clips of her?**
+Yes, please do. Just don't pass her off as your own character, and let people know an AI is listening.
 
-**Can I clip her?**
-Please do. Clips and streams with her are yours to share. Just don't present her as your own character.
-
-**She did something weird.**
-She's an alpha, and she's a fox. [Tell me about it](https://github.com/reyshea/Project-Yuzu/issues).
+**Something broke. Where do I tell you?**
+[Open an issue here](https://github.com/reyshea/Project-Yuzu/issues) or DM me. What you were doing and what happened is enough to start with.
 
 ---
 
 <p align="center">
-  <b>If she made you smile, leave a ⭐. She'll pretend she doesn't care.</b><br><br>
-  Made by Hit (Reyshea) at <a href="https://radegenstudios.com/project-yuzu/">Radegen Studios</a>
+  Made by Hit (Reyshea) at <a href="https://radegenstudios.com/project-yuzu/">Radegen Studios</a>, with one very opinionated fox.<br>
+  If you want to follow along, a star helps more people find her.
 </p>
