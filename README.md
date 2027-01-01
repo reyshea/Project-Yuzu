@@ -23,8 +23,6 @@
   <a href="https://www.youtube.com/@RadegenStudios"><img src="images/button_youtube.png" alt="Watch on YouTube" width="32%"></a>
 </p>
 
-> Inspired by [Neuro-sama](https://www.youtube.com/@Neurosama)
-
 > [!NOTE]
 > Yuzu is in closed alpha, so the download needs a key from me. Read the [alpha page](https://radegenstudios.com/Yuzu-Chan/alpha/) and DM me on Discord to get one. She's free during the alpha.
 >
