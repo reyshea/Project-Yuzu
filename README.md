@@ -29,117 +29,102 @@
   <a href="https://x.com/RadegenStudios">Twitter / X</a>
 </h3>
 
----
 
-## Why I'm making her
+<p align="center"><img src="banner_meet.webp" alt="Meet Yuzu" width="100%"></p>
 
-When I stream, most of the time it's just me talking to chat. I wanted someone else in the room, like a friend on the couch who has opinions about the game and isn't afraid to tell me I'm bad at it.
+When I stream, most of the time it's just me talking to chat. I wanted someone else in the room, like a friend on the couch who has opinions about the game and isn't afraid to tell me I'm bad at it. So I built Yuzu.
 
-There are plenty of bots that say "thanks for the follow!" every five minutes. I didn't want another one. I wanted somebody I could argue with at 2 AM about whether that last death was my fault.
-
-So I built Yuzu. Under the hood she's a mic, an AI model, a voice and some screenshots, and the goal is that you forget about all of that after ten minutes.
-
-## Who she is
-
-<img src="images/yuzu.jpg" alt="Painting of Yuzu with a bunny on her head" width="340" align="right">
-
-Yuzu is playful, curious, a little bratty, and warm once you get past the teasing. She has blue eyes, blonde hair, fluffy ears, a tail, and a small orange fox clip she wears everywhere. She likes late nights, salty snacks, cats, petty wins and "one more game". She hates fake positivity and being treated like a mascot.
+She likes late nights, salty snacks, cats and "one more game". She hates fake positivity. She picks a side and keeps it, and when she loses she wants a rematch. If you've had a bad day, she drops the jokes and just talks to you.
 
 She says she's a fox spirit from the Citrus Court who got exiled through the Glass Stream. I've stopped arguing about it.
 
-What makes her fun is that she doesn't just agree with you. She picks a side and keeps it, and if you bring up the same fight three streams later she still remembers where she stood. When she's wrong about a fact, she'll own it. When she loses, she wants a rematch and she will bring it up again.
-
-She can also tell when it's not the time for jokes. If you've had a bad day she drops the bit and talks to you normally.
-
-## What it's like having her around
-
-**You just talk to her.** Hold a key or go hands-free, and she answers out loud. If she's going on too long, talk over her and she stops. She learns your voice during setup, so she knows when it's you.
-
-**She keeps track of your life a little.** Mention a vet appointment tomorrow and she'll ask how it went. She remembers names, running jokes and what happened on past streams. You can open her memory, read everything in it and delete what you don't want her to keep.
-
-**She watches with you.** If you let her see your screen, she can notice that you've been stuck on the same boss for twelve minutes. She stays quiet when the fight gets intense and says something right after.
-
-**She plays Minecraft.** On Java Edition, Yuzu joins your world as her own player, with her own inventory and her own plans. She mines, fights, builds things she came up with and looks out for you. You can put her view on stream through OBS, so people see the world from her side too.
+<p align="center"><img src="banner_do.webp" alt="What she gets up to" width="100%"></p>
 
 <p align="center">
-  <img src="images/minecraft.jpg" alt="Minecraft seen through Yuzu's eyes" width="100%"><br>
-  <sub>Minecraft through Yuzu's eyes</sub>
+  <img src="card_talk.webp" alt="Talks back. Push-to-talk or hands-free. Cut her off whenever you like." width="49%">
+  <img src="card_chat.webp" alt="Reads Twitch chat. She answers people and thanks subs in her own words." width="49%">
+</p>
+<p align="center">
+  <img src="card_minecraft.webp" alt="Plays Minecraft. Her own player, her own plans, her own weird builds." width="49%">
+  <img src="card_screen.webp" alt="Watches your game. Stuck on a boss for twelve minutes? She noticed." width="49%">
+</p>
+<p align="center">
+  <img src="card_memory.webp" alt="Remembers names, running jokes, grudges and your vet appointment." width="49%">
+  <img src="card_avatar.webp" alt="Moves her model. Face, ears and tail follow her mood in VTube Studio." width="49%">
+</p>
+<p align="center">
+  <img src="card_sound.webp" alt="Has a soundboard. You can ask for a sound. She can say no." width="49%">
+  <img src="card_mod.webp" alt="Guards your chat. Spam bots, copycats and spoilers stay out." width="49%">
 </p>
 
-**She has a soundboard and a mind of her own.** You give her the clips. She decides when to use them. You can ask for one, and she can say no.
-
-## On stream
-
-Yuzu reads Twitch chat and answers people, out loud or in chat. She thanks new followers, subs, raids and bits in her own words, so it sounds different every time.
-
-If you have to step away, say "brb" and she keeps the stream going until you're back. She picks topics, reacts to what chat says and moves on when something isn't landing.
-
-She moves her own VTube Studio model. Her face, ears and tail follow her mood, she nods and tilts while she talks, and she can use the hotkeys you've set up on your model. There are live subtitles for OBS as well.
-
-She can also moderate. She catches spam bots and copycat accounts, keeps story spoilers out of chat, and you can tell her to time somebody out by voice while your hands are busy. If that's all you want, there's a light setup that only runs her as a Twitch mod bot.
-
-She works on Discord too. She can sit in your server's voice channel and talk with your friends.
-
-## What's coming next
-
-I'm already using these in my own builds, and they're planned for the next update:
-
-- Texting with her on Discord. She answers your DMs, and sometimes she texts you first.
-- Bringing her into your own private and group calls on Discord.
-- Host mode, where you hand her the whole stream and it's her show.
-- A word filter for anything you don't want said on your channel.
-- Minecraft memories, so she can talk about what you two did last week.
-
-## How it works
-
-Everything runs from the Desk, an app on your PC where you switch each part of her on and off. Setup walks you through the rest.
+Need to step away? Say "brb" and she keeps the stream going until you're back. She can also sit in your Discord server's voice channel and talk with your friends.
 
 <p align="center">
-  <img src="images/desk.jpg" alt="The Desk, the app that runs Yuzu" width="100%"><br>
-  <sub>The Desk in my current build, with a sample chat</sub>
+  <img src="minecraft.jpg" alt="Minecraft seen through Yuzu's eyes" width="100%"><br>
+  <sub>Minecraft (Java) through Yuzu's eyes. You can put her view on stream with OBS.</sub>
 </p>
 
-| | Your options |
-|---|---|
-| Her brain | OpenAI is what she's tuned on, and usually costs a few cents an hour of chatting. Claude, Gemini, Groq, OpenRouter and Grok work with your own key. You can also run a free AI on your own PC, or rent a GPU. |
-| Her voice | A free local voice on an NVIDIA card, the OpenAI voice, or a plainer free one that needs no graphics card. |
-| Her memory | Saved on your PC by default. |
-| Her avatar | Any VTube Studio model. Optional. |
+<p align="center">
+  <img src="desk.jpg" alt="The Desk, the app that runs Yuzu" width="100%"><br>
+  <sub>The Desk, where you switch each part of her on and off. This is my current build with a sample chat.</sub>
+</p>
 
-Your settings, keys, logs and her memories stay on your PC. What she hears and sees goes to the AI service you connect, so she can answer. If you run both her brain and her voice yourself, that stays with you too. The mic, the screen and chat can each be switched off whenever you like.
+<p align="center"><img src="banner_next.webp" alt="Coming next" width="100%"></p>
 
-## Will it run on my PC?
+- **Texting on Discord.** She answers your DMs, and sometimes she texts you first.
+- **Your own Discord calls**, private or group.
+- **Host mode.** Hand her the stream and it's her show.
+- **A word filter** for anything you don't want said on your channel.
+- **Minecraft memories**, so she can talk about what you two did last week.
+
+<p align="center"><img src="banner_try.webp" alt="Come meet her" width="100%"></p>
+
+Yuzu is unfinished. She'll mishear you, repeat herself and sometimes crash, and I want to hear about it when she does. Testers get new builds first, a direct line to me, and a say in how she turns out.
+
+Read the **[alpha tester page](https://radegenstudios.com/Yuzu-Chan/alpha/)**, then DM me on Discord. My name is on that page.
+
+<details>
+<summary><b>Will she run on my PC?</b></summary>
+<br>
 
 - Windows 10 or 11, 64-bit
 - A mic, and headphones so she doesn't hear herself
 - About 20 GB of free space
 - An NVIDIA card with 8 GB of video memory if you want the free local voice
 
-AMD and Intel cards are fine with the other voices. There's no Mac or Linux version yet. You don't have to stream either, she's happy to hang out while you play.
+AMD and Intel cards are fine with the other voices. There's no Mac or Linux version yet. You don't have to stream, she's happy to hang out while you play.
 
-## Try her
+</details>
 
-<img src="images/yuzu_sleeping.jpg" alt="Yuzu asleep" width="200" align="right">
+<details>
+<summary><b>What does she run on, and what does it cost?</b></summary>
+<br>
 
-Yuzu is in a closed alpha and it's free while it lasts. She's unfinished. She'll mishear you, repeat herself and sometimes crash, and I want to hear about it when she does.
+Yuzu is free during the alpha. For her brain you can connect OpenAI, which usually costs a few cents an hour of chatting, or Claude, Gemini, Groq, OpenRouter or Grok with your own key. You can also run a free AI on your own PC, or rent a GPU. Her voice can be a free local one, the OpenAI voice, or a plainer free one.
 
-Testers get new builds first, a direct line to me, and a say in how she turns out.
+If you connect a paid service, you pay them for what you use, so set a limit there.
 
-Read the [alpha tester page](https://radegenstudios.com/Yuzu-Chan/alpha/), then DM me on Discord. My name is on that page. Tell me what's in your PC, whether you stream, and why you want to meet her. I'm one person, so it can take me a bit, but I read everything.
+</details>
 
-## Questions people ask
+<details>
+<summary><b>Where does my stuff go?</b></summary>
+<br>
 
-**Is the code open source?**
-No, her code is private. This repo is for patch notes, news and bug reports.
+Your settings, keys, logs and her memories stay on your PC. What she hears and sees goes to the AI service you connect, so she can answer. You can switch off the mic, the screen and chat whenever you like.
 
-**What does she cost?**
-Nothing during the alpha. If you connect a paid AI service, you pay them for what you use, so set a limit there.
+</details>
 
-**Can I post clips of her?**
-Yes, please do. Just don't pass her off as your own character, and let people know an AI is listening.
+<details>
+<summary><b>Is the code open source? Can I post clips?</b></summary>
+<br>
 
-**Something broke. Where do I tell you?**
-[Open an issue here](https://github.com/reyshea/Project-Yuzu/issues) or DM me. What you were doing and what happened is enough to start with.
+Her code is private. This repo is for patch notes, news and bug reports.
+
+Clips are welcome. Just don't pass her off as your own character, and let people know an AI is listening.
+
+</details>
+
+Found a bug? [Tell me about it here](https://github.com/reyshea/Project-Yuzu/issues).
 
 ---
 
