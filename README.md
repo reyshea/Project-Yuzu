@@ -23,6 +23,10 @@
   <a href="https://radegenstudios.com/Yuzu-Chan/">Website</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/reyshea/Project-Yuzu/releases">Patch notes</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@RadegenStudios">YouTube</a>
+  &nbsp;·&nbsp;
+  <a href="https://x.com/RadegenStudios">Twitter / X</a>
 </h3>
 
 ---
@@ -36,6 +40,8 @@ There are plenty of bots that say "thanks for the follow!" every five minutes. I
 So I built Yuzu. Under the hood she's a mic, an AI model, a voice and some screenshots, and the goal is that you forget about all of that after ten minutes.
 
 ## Who she is
+
+<img src="images/yuzu.jpg" alt="Painting of Yuzu with a bunny on her head" width="340" align="right">
 
 Yuzu is playful, curious, a little bratty, and warm once you get past the teasing. She has blue eyes, blonde hair, fluffy ears, a tail, and a small orange fox clip she wears everywhere. She likes late nights, salty snacks, cats, petty wins and "one more game". She hates fake positivity and being treated like a mascot.
 
@@ -54,6 +60,11 @@ She can also tell when it's not the time for jokes. If you've had a bad day she 
 **She watches with you.** If you let her see your screen, she can notice that you've been stuck on the same boss for twelve minutes. She stays quiet when the fight gets intense and says something right after.
 
 **She plays Minecraft.** On Java Edition, Yuzu joins your world as her own player, with her own inventory and her own plans. She mines, fights, builds things she came up with and looks out for you. You can put her view on stream through OBS, so people see the world from her side too.
+
+<p align="center">
+  <img src="images/minecraft.jpg" alt="Minecraft seen through Yuzu's eyes" width="100%"><br>
+  <sub>Minecraft through Yuzu's eyes</sub>
+</p>
 
 **She has a soundboard and a mind of her own.** You give her the clips. She decides when to use them. You can ask for one, and she can say no.
 
@@ -83,6 +94,11 @@ I'm already using these in my own builds, and they're planned for the next updat
 
 Everything runs from the Desk, an app on your PC where you switch each part of her on and off. Setup walks you through the rest.
 
+<p align="center">
+  <img src="images/desk.jpg" alt="The Desk, the app that runs Yuzu" width="100%"><br>
+  <sub>The Desk in my current build, with a sample chat</sub>
+</p>
+
 | | Your options |
 |---|---|
 | Her brain | OpenAI is what she's tuned on, and usually costs a few cents an hour of chatting. Claude, Gemini, Groq, OpenRouter and Grok work with your own key. You can also run a free AI on your own PC, or rent a GPU. |
@@ -102,6 +118,8 @@ Your settings, keys, logs and her memories stay on your PC. What she hears and s
 AMD and Intel cards are fine with the other voices. There's no Mac or Linux version yet. You don't have to stream either, she's happy to hang out while you play.
 
 ## Try her
+
+<img src="images/yuzu_sleeping.jpg" alt="Yuzu asleep" width="200" align="right">
 
 Yuzu is in a closed alpha and it's free while it lasts. She's unfinished. She'll mishear you, repeat herself and sometimes crash, and I want to hear about it when she does.
 
@@ -127,5 +145,5 @@ Yes, please do. Just don't pass her off as your own character, and let people kn
 
 <p align="center">
   Made by Hit (Reyshea) at <a href="https://radegenstudios.com/project-yuzu/">Radegen Studios</a>, with one very opinionated fox.<br>
-  If you want to follow along, a star helps more people find her.
+  Follow along on <a href="https://www.youtube.com/@RadegenStudios">YouTube</a> and <a href="https://x.com/RadegenStudios">Twitter / X</a>, or leave a star so more people find her.
 </p>
